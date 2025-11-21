@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\GoGreen.Users\GoGreen.Users.csproj" />
+      <ProjectReference Include="..\GoGreen.Trees\GoGreen.Trees.csproj" />
   </ItemGroup>
 
 </Project>
